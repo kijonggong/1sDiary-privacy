@@ -3,7 +3,7 @@ title: 1s Diary
 ---
 # Privacy Policy / 개인정보 처리 방침
 
-**Last updated / 마지막 업데이트: 2026-12-16**
+**Last updated / 마지막 업데이트: 2026-12-23**
 
 ---
 
@@ -15,9 +15,9 @@ title: 1s Diary
 
 - Normalized clips (MP4 videos created from videos, photos, Motion Photos, or in-app camera captures) and their JPG thumbnails are stored in the app's private storage on your device.
 - The app's local database stores projects, project settings, clips (dates, durations, framing, favorites, source URIs, GPS coordinates if present in the source media, and the time the source was captured), and day notes. The app does not write the source URI to a Drive or ZIP backup. A backup file written by version 0.5.0 or earlier keeps it until the app rewrites that file.
-- Device-only preferences store your active project, default aspect ratio, theme mode, daily reminder toggle and time, background music URIs, unmetered-network sync setting, connected Google email, the Drive permission ID, last sync time, and whether the microphone prompt was shown. These device-only settings are not uploaded.
+- Device-only preferences store your active project, default aspect ratio, theme mode, daily reminder toggle and time, background music URIs, camera grid setting, home screen background video setting, unmetered-network sync setting, connected Google email, the Drive permission ID, last sync time, the last sync problem and the number of clips whose video was missing in Drive, and whether the microphone prompt was shown. These device-only settings are not uploaded.
 - When daily reminders are on, the app checks your local database on the device to see if today already has a clip before posting a notification.
-- When you open **past-date auto-fill** or **smart-fill** (with gallery permission), the app reads candidate media on your device **before** you choose which clips to keep. Past-date auto-fill reads video IDs, display names, durations, dates taken, and preview thumbnails for that day. Smart-fill reads IDs, display names, dates taken, and video durations for videos and accessible photos in the displayed month. Nothing is saved or uploaded by this step; only items you confirm are imported.
+- When you open **past-date auto-fill** or **smart-fill** (with gallery permission), the app reads candidate media on your device **before** you choose which clips to keep. Past-date auto-fill reads IDs, display names, dates taken, video durations, and preview thumbnails for the videos and accessible photos of that day. Smart-fill reads IDs, display names, dates taken, and video durations for videos and accessible photos in the displayed month. Nothing is saved or uploaded by this step; only items you confirm are imported.
 - When you pick background music for a project, the app reads that audio file's display name and keeps read access to its URI on your device.
 - The app has no analytics, crash reporting, advertising SDKs, or tracking SDKs. Smart-fill suggestions and recording-streak counts run locally on your device.
 
@@ -25,7 +25,7 @@ title: 1s Diary
 
 - **Sharing clips and montages:** Even without Drive sync, you can share a clip or exported montage to another app, or open an exported montage in an external player. This happens only when you choose to share or play, and the receiving app handles that data under its own privacy policy.
 - **ZIP backup and restore:** You can export a project as a ZIP archive to any location or storage provider you pick (device storage or a cloud provider). This happens only when you export, and the chosen storage provider handles the file under its own privacy policy. The ZIP contains a metadata file with the same fields as Drive sync, the MP4 files of the clips that are not deleted, and the JPG thumbnails.
-- **Saving to the device gallery:** Saving a clip or exporting a montage writes an MP4 file to the public `Movies/1s Diary` folder on your device, where other apps with media access can read it. Exported montages can include your chosen background music, day-note subtitles, and GPS coordinates rounded to one decimal place (if you turn on "Show the place").
+- **Saving to the device gallery:** Saving a clip or exporting a montage writes an MP4 file to the public `Movies/1s Diary` folder on your device, where other apps with media access can read it. Exported montages can include the dates of the clips, the project name on intro and outro cards, your chosen background music, day-note subtitles, and GPS coordinates rounded to one decimal place (if you turn on "Show the place").
 - **Home-screen widget:** If you add the home-screen widget, the app sends today's status, streak or clip count, and a downsampled bitmap copy of today's clip thumbnail to your Android launcher.
 
 ### Google Drive sync (optional)
@@ -84,9 +84,9 @@ For questions about this policy, email <airgunkk@gmail.com>.
 
 - 정규화한 클립(동영상·사진·모션 포토·앱 내 카메라 촬영본을 MP4 파일로 만든 것)과 JPG 썸네일은 기기의 앱 전용 저장소에 저장합니다.
 - 앱의 로컬 데이터베이스에는 프로젝트, 프로젝트 설정, 클립(날짜, 길이, 프레이밍, 즐겨찾기, 원본 URI, 원본 미디어에 포함된 경우의 GPS 좌표, 원본을 찍은 시각), 날짜 메모를 저장합니다. 앱은 원본 URI를 Drive 백업과 ZIP 백업에 쓰지 않습니다. 0.5.0 이하 버전이 쓴 백업 파일에는 앱이 그 파일을 다시 쓸 때까지 남아 있습니다.
-- 기기 전용 환경 설정에는 활성 프로젝트, 기본 화면 비율, 테마 모드, 일일 알림 켜기/끄기와 시각, 배경 음악 URI, 비종량제 네트워크 동기화 설정, 연결된 Google 이메일, Drive 권한 ID, 최근 동기화 시각, 마이크 권한 요청 여부를 저장합니다. 이 기기 전용 설정은 업로드하지 않습니다.
+- 기기 전용 환경 설정에는 활성 프로젝트, 기본 화면 비율, 테마 모드, 일일 알림 켜기/끄기와 시각, 배경 음악 URI, 카메라 격자 설정, 첫 화면 배경 영상 설정, 비종량제 네트워크 동기화 설정, 연결된 Google 이메일, Drive 권한 ID, 최근 동기화 시각, 최근 동기화 문제와 Drive에 동영상이 없던 클립 수, 마이크 권한 요청 여부를 저장합니다. 이 기기 전용 설정은 업로드하지 않습니다.
 - 일일 알림을 켜면 앱은 알림을 띄우기 전에 기기의 로컬 데이터베이스에서 오늘 클립이 있는지 확인합니다.
-- 갤러리 권한이 있는 상태에서 **지난 날짜 자동 채우기**나 **스마트 자동 채우기**를 열면, 사용자가 보관할 클립을 고르기 **전에** 기기의 후보 미디어를 조회합니다. 지난 날짜 자동 채우기는 해당 날짜 동영상의 ID, 표시 이름, 길이, 촬영 시각, 미리보기 썸네일을 읽습니다. 스마트 자동 채우기는 표시 중인 달의 동영상과 접근 가능한 사진의 ID, 표시 이름, 촬영 시각, 동영상 길이를 읽습니다. 이 단계에서는 아무것도 저장하거나 업로드하지 않으며, 사용자가 확정한 항목만 가져옵니다.
+- 갤러리 권한이 있는 상태에서 **지난 날짜 자동 채우기**나 **스마트 자동 채우기**를 열면, 사용자가 보관할 클립을 고르기 **전에** 기기의 후보 미디어를 조회합니다. 지난 날짜 자동 채우기는 해당 날짜의 동영상과 접근 가능한 사진의 ID, 표시 이름, 촬영 시각, 동영상 길이, 미리보기 썸네일을 읽습니다. 스마트 자동 채우기는 표시 중인 달의 동영상과 접근 가능한 사진의 ID, 표시 이름, 촬영 시각, 동영상 길이를 읽습니다. 이 단계에서는 아무것도 저장하거나 업로드하지 않으며, 사용자가 확정한 항목만 가져옵니다.
 - 프로젝트의 배경 음악을 고르면 앱은 선택한 오디오 파일의 표시 이름을 읽고 기기에서 해당 URI의 읽기 권한을 유지합니다.
 - 앱에는 분석 도구, 원격 오류 보고, 광고 SDK, 추적 SDK가 없습니다. 스마트 자동 채우기 추천과 연속 기록 일수 계산은 기기 안에서만 실행됩니다.
 
@@ -94,7 +94,7 @@ For questions about this policy, email <airgunkk@gmail.com>.
 
 - **클립 및 영상 공유:** Drive 동기화를 쓰지 않아도 클립이나 내보낸 영상을 다른 앱으로 공유하거나 외부 재생기로 열 수 있습니다. 이는 사용자가 직접 공유 또는 재생을 선택할 때만 실행되며, 수신 앱은 자체 개인정보 처리 방침에 따라 데이터를 처리합니다.
 - **ZIP 백업 및 복원:** 사용자는 프로젝트를 ZIP 파일로 만들어 자신이 고른 기기 저장소나 클라우드 문서 제공자에 저장할 수 있습니다. 이는 사용자가 직접 내보낼 때만 실행되며, 선택한 제공자가 자체 개인정보 처리 방침에 따라 파일을 처리합니다. ZIP에는 Drive 동기화와 같은 항목을 담은 메타데이터 파일, 삭제되지 않은 클립의 MP4 파일, JPG 썸네일이 들어갑니다.
-- **기기 공용 갤러리 저장:** 클립을 저장하거나 영상을 내보내면 기기의 공용 `Movies/1s Diary` 폴더에 MP4 파일이 저장되어 미디어 접근 권한이 있는 다른 앱이 읽을 수 있습니다. 내보낸 영상에는 선택한 배경 음악, 날짜 메모 자막, 소수점 한 자리로 반올림한 GPS 좌표("장소 표시"를 켠 경우)가 들어갈 수 있습니다.
+- **기기 공용 갤러리 저장:** 클립을 저장하거나 영상을 내보내면 기기의 공용 `Movies/1s Diary` 폴더에 MP4 파일이 저장되어 미디어 접근 권한이 있는 다른 앱이 읽을 수 있습니다. 내보낸 영상에는 클립의 날짜, 인트로·아웃트로 카드의 프로젝트 이름, 선택한 배경 음악, 날짜 메모 자막, 소수점 한 자리로 반올림한 GPS 좌표("장소 표시"를 켠 경우)가 들어갈 수 있습니다.
 - **홈 화면 위젯:** 홈 화면 위젯을 추가하면 앱은 오늘 기록 여부, 연속 기록 일수 또는 클립 수, 축소한 오늘의 썸네일 비트맵 사본을 Android 런처에 전달합니다.
 
 ### Google Drive 동기화 (선택)
@@ -110,7 +110,7 @@ For questions about this policy, email <airgunkk@gmail.com>.
   - **날짜 메모:** 메모 ID, 프로젝트 ID, 날짜, 메모 본문, 자막 표시 여부, 생성·수정 시각, 삭제 표식, Drive 파일 ID.
 - **GPS 좌표:** 앱은 기기 위치 권한을 요청하지 않고 위치 센서를 읽지 않습니다. 가져온 미디어에 GPS 메타데이터가 있으면 좌표를 읽어 저장합니다. 좌표는 Drive 동기화와 ZIP 백업에 포함됩니다. "장소 표시"를 켜면 내보낸 영상에 반올림한 좌표를 넣을 수 있습니다. 좌표를 Drive에 올리지 않으려면 동기화를 끄거나 가져오기 전에 미디어의 위치 정보를 지우세요.
 - **네트워크 조건:** "비종량제 네트워크에서만 동기화"를 켜면 비종량제 연결에서만 동기화합니다(종량제 Wi-Fi는 막고, 다른 비종량제 연결은 허용합니다).
-- **삭제 및 연결 해제:** 클립이나 프로젝트를 삭제하면 클립의 동영상 파일과 썸네일 파일을 기기에서 지우고 데이터베이스 행에 삭제 표식을 붙입니다. 동기화가 이 삭제를 전파합니다. 메모를 삭제하면 같은 삭제 표식만 붙습니다. 메모에는 미디어 파일이 없습니다. 삭제된 행(메모 본문과 클립 GPS 좌표 포함)은 메타데이터 스냅샷에 남을 수 있습니다. 동기화는 Drive의 구형 클립 MP4 파일을 지울 수 있습니다. 연결 해제는 저장한 이메일을 지우고 정기 동기화를 취소합니다. 그 계정의 Drive 권한 철회를 시도합니다. 앱은 기기의 Google 계정에서 로그아웃하지 않습니다. 로컬 데이터는 유지합니다. Drive 권한 ID는 같은 계정을 다시 연결할 때 Drive 파일 ID를 재사용하기 위해 기기에 남습니다. Drive에 이미 저장된 백업은 삭제되지 않습니다.
+- **삭제 및 연결 해제:** 클립이나 프로젝트를 삭제하면 클립의 동영상 파일과 썸네일 파일을 기기에서 지우고 데이터베이스 행에 삭제 표식을 붙입니다. 동기화가 이 삭제를 전파합니다. 메모를 삭제하면 같은 삭제 표식만 붙습니다. 메모에는 미디어 파일이 없습니다. 삭제된 행(메모 본문과 클립 GPS 좌표 포함)은 메타데이터 스냅샷에 남을 수 있습니다. 동기화는 더 이상 쓰지 않는 클립 MP4 파일을 Drive에서 지웁니다. 연결 해제는 저장한 이메일을 지우고 정기 동기화를 취소합니다. 그 계정의 Drive 권한 철회를 시도합니다. 앱은 기기의 Google 계정에서 로그아웃하지 않습니다. 로컬 데이터는 유지합니다. Drive 권한 ID는 같은 계정을 다시 연결할 때 Drive 파일 ID를 재사용하기 위해 기기에 남습니다. Drive에 이미 저장된 백업은 삭제되지 않습니다.
 
 ### 앱이 사용하는 권한
 
